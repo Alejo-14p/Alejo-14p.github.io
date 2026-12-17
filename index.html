@@ -126,6 +126,8 @@ function go(n){
 var sg=$('song'),mu=$('mu');$('env').onclick=function(){try{sg.volume=.85;sg.play();mu.style.display='block';mu.textContent='🎵'}catch(e){}this.textContent='💖';setTimeout(function(){go(1)},500)};
 
 mu.onclick=function(){if(sg.paused){sg.play();mu.textContent='🎵'}else{sg.pause();mu.textContent='🔇'}};
+var WA='50361163871',MSG=['Alejandro, ya vi tu página… y mi respuesta es sí :)','Alejandro, ya vi tu página. Gracias por todo lo que pusiste en ella. Me gustaría que hablemos.'];
+['end','end2'].forEach(function(id,i){var a=document.createElement('a');a.className='btn';a.target='_blank';a.rel='noopener';a.textContent='Cuéntale a Alejandro';a.style.cssText='display:inline-block;text-decoration:none;margin-top:18px';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(MSG[i]);$(id).appendChild(a)});
 /* ---- Hilo rojo ---- */
 var thInit=false;
 function initThread(){
